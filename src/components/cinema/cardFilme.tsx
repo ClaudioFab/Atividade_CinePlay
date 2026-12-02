@@ -1,6 +1,4 @@
-import { ImageSourcePropType, StyleSheet, Text, View } from "react-native";
-
-import Images from "@/components/cinema/images";
+import { Image, ImageSourcePropType, StyleSheet, Text, View } from "react-native";
 
 type ServiceProps = {
   imagem: ImageSourcePropType;
@@ -11,17 +9,10 @@ type ServiceProps = {
   disponibilidade: boolean;
 };
 
-export default function Service({
-  imagem,
-  nome,
-  genero,
-  duracao,
-  horario,
-  disponibilidade,
-}: ServiceProps) {
+export default function Service({imagem,nome,genero,duracao,horario,disponibilidade,}: ServiceProps) {
   return (
     <View style={estilo.card}>
-      <Images endereco={imagem} />
+      <Image source={imagem} style={estilo.imagem} />
 
       {/*Segunda view para alinhar texto*/}
       <View style={estilo.info}>
@@ -45,9 +36,10 @@ export default function Service({
 
 const estilo = StyleSheet.create({
   card: {
-    alignItems: "center",
+    flexDirection: "row", // Elementos lado a lado
+    alignItems: "flex-start",
     backgroundColor: "#0B140E",
-    padding: 20,
+    padding: 15,
     borderRadius: 12,
     marginTop: 16,
     marginBottom: 5,
@@ -55,36 +47,49 @@ const estilo = StyleSheet.create({
     borderColor: "rgba(0, 255, 65, 0.3)",
     overflow: "hidden",
   },
+
+  imagem: {
+    width: 100,
+    height: 150,
+    resizeMode: "contain",
+    marginRight: 12,
+  },
+
   info: {
     flex: 1,
-    paddingVertical: 16,
-    paddingHorizontal: 16,
+    paddingVertical: 0,
+    paddingHorizontal: 0,
   },
+
   nome: {
-    fontSize: 18,
+    fontSize: 16,
     fontWeight: "bold",
     color: "white",
     marginBottom: 6,
   },
+
   genero: {
-    fontSize: 15,
+    fontSize: 13,
     color: "#A3B8A8",
-    lineHeight: 22,
+    lineHeight: 20,
   },
+
   duracao: {
-    fontSize: 15,
+    fontSize: 13,
     color: "#A3B8A8",
-    lineHeight: 22,
+    lineHeight: 20,
   },
+
   horario: {
-    fontSize: 15,
+    fontSize: 13,
     color: "#A3B8A8",
-    lineHeight: 22,
+    lineHeight: 20,
   },
+
   disponibilidade: {
-    fontSize: 15,
+    fontSize: 13,
     fontWeight: "bold",
     marginTop: 4,
-    lineHeight: 22,
+    lineHeight: 20,
   },
 });

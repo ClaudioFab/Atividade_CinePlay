@@ -29,26 +29,9 @@ export default function HomeScreen() {
         genero="Animação - Ação - Aventura"
         duracao={45}
         horario="18:00 - 20:00"
-        disponibilidade={true}
+        disponibilidade={false}
       />
-      {/*card 3*/}
-      <Cards
-        imagem={require("@/assets/images/cavFilme.jpg")}
-        nome="Os Cavaleiros do Zodíaco – A Batalha dos Deuses"
-        genero="Animação - Ação - Aventura"
-        duracao={45}
-        horario="18:00 - 20:00"
-        disponibilidade={true}
-      />
-      {/*card 4*/}
-      <Cards
-        imagem={require("@/assets/images/cavFilme.jpg")}
-        nome="Os Cavaleiros do Zodíaco – A Batalha dos Deuses"
-        genero="Animação - Ação - Aventura"
-        duracao={45}
-        horario="18:00 - 20:00"
-        disponibilidade={true}
-      />
+    
 
       <Footer />
     </ScrollView>
