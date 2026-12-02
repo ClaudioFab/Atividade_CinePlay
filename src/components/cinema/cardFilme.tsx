@@ -9,7 +9,7 @@ type ServiceProps = {
   disponibilidade: boolean;
 };
 
-export default function Service({imagem,nome,genero,duracao,horario,disponibilidade,}: ServiceProps) {
+export default function CardFilme({imagem,nome,genero,duracao,horario,disponibilidade,}: ServiceProps) {
   return (
     <View style={estilo.card}>
       <Image source={imagem} style={estilo.imagem} />
