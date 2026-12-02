@@ -1,4 +1,12 @@
-import { Image, ImageSourcePropType, StyleSheet, Text, View, Pressable, Linking } from "react-native";
+import {
+  Image,
+  ImageSourcePropType,
+  StyleSheet,
+  Text,
+  View,
+  Pressable,
+  Linking,
+} from "react-native";
 
 type ServiceProps = {
   imagem: ImageSourcePropType;
@@ -11,7 +19,27 @@ type ServiceProps = {
   trailer: string;
 };
 
-export default function CardFilme({ imagem, nome, genero, duracao, horario, disponibilidade, avaliacao, trailer }: ServiceProps) {
+export default function CardFilme({
+  imagem,
+  nome,
+  genero,
+  duracao,
+  horario,
+  disponibilidade,
+  avaliacao,
+  trailer,
+}: ServiceProps) {
+  //--------------------------------------------------------------------------------
+  //Exibir uma mensagem especial para filmes com ingressos esgotados.
+  let mensagemAviso = null;
+
+  if (!disponibilidade) {
+    mensagemAviso = (
+      <Text style={estilo.avisoEsgotado}>⚠️ Tente novamente mais tarde.</Text>
+    );
+  }
+  //--------------------------------------------------------------------------------
+
   return (
     <View style={estilo.card}>
       <View style={estilo.colunaImagem}>
@@ -25,10 +53,8 @@ export default function CardFilme({ imagem, nome, genero, duracao, horario, disp
         </Pressable>
       </View>
 
-
       {/*Segunda view para alinhar texto*/}
       <View style={estilo.info}>
-
         <Text style={estilo.nome}>{nome}</Text>
 
         <Text style={estilo.genero}>Gênero: {genero}</Text>
@@ -37,10 +63,9 @@ export default function CardFilme({ imagem, nome, genero, duracao, horario, disp
 
         <Text style={estilo.horario}>Horário: {horario}</Text>
 
-
         {/* Avaliação de estrelas */}
-        <Text style={estilo.avaliacao}>Avaliação: {" "}
-          {"★".repeat(avaliacao)}
+        <Text style={estilo.avaliacao}>
+          Avaliação: {"★".repeat(avaliacao)}
           {"☆".repeat(5 - avaliacao)}
         </Text>
 
@@ -53,6 +78,10 @@ export default function CardFilme({ imagem, nome, genero, duracao, horario, disp
           {disponibilidade ? "Ingressos disponíveis" : "Sessão esgotada"}
         </Text>
 
+        {/*
+        Exibe a variável na tela caso não seja null
+        Exibir uma mensagem especial para filmes com ingressos esgotados.*/}
+        {mensagemAviso}
       </View>
     </View>
   );
@@ -141,5 +170,10 @@ const estilo = StyleSheet.create({
   colunaImagem: {
     alignItems: "center",
     marginRight: 12,
+  },
+  avisoEsgotado: {
+    fontSize: 12,
+    color: "#FF8080",
+    marginTop: 2,
   },
 });
