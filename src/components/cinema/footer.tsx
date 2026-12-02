@@ -6,9 +6,9 @@ import Images from "@/components/cinema/images";
 export default function Footer() {
   return (
     <>
-      <Images endereco={require('@/assets/images/pipoca.png')} />
+      <Images endereco={require('@/assets/images/cineFundo.png')} />
       <Text style={estilo.texto}>
-        Wayne Corp - Gotham LTDA®
+        CinePlay - Cinema LTDA®
       </Text>
     </>
   );
@@ -17,9 +17,9 @@ export default function Footer() {
 const estilo = StyleSheet.create({
   texto: {
     fontSize: 12,
-    color: "white",
+    color: "#80FF9E",
     textAlign: "center",
-    marginTop: 12,
+    marginTop: 2,
     marginBottom: 16,
   },
 });

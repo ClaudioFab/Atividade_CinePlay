@@ -2,7 +2,7 @@
 import { StyleSheet, Text, ScrollView } from "react-native";
 
 import Header from "@/components/cinema/header";
-import Sessoes from "@/components/cinema/sessoes";
+import Cards from "@/components/cinema/cardFilme";
 import Footer from "@/components/cinema/footer";
 
 //Main
@@ -14,12 +14,40 @@ export default function HomeScreen() {
       {/* nome, genero, duracao, horario, disponibilidade, */}
 
       {/*card 1*/}
-      <Sessoes
-        nome ="bla"
-        genero="ble"
-        duracao="bli"
-        horario="blo"
-        disponibilidade="blu"
+      <Cards
+        imagem={require("@/assets/images/cavFilme.jpg")}
+        nome="Os Cavaleiros do Zodíaco – A Batalha dos Deuses"
+        genero="Animação - Ação - Aventura"
+        duracao={45}
+        horario="18:00 - 20:00"
+        disponibilidade={true}
+      />
+      {/*card 2*/}
+      <Cards
+        imagem={require("@/assets/images/cavFilme.jpg")}
+        nome="Os Cavaleiros do Zodíaco – A Batalha dos Deuses"
+        genero="Animação - Ação - Aventura"
+        duracao={45}
+        horario="18:00 - 20:00"
+        disponibilidade={true}
+      />
+      {/*card 3*/}
+      <Cards
+        imagem={require("@/assets/images/cavFilme.jpg")}
+        nome="Os Cavaleiros do Zodíaco – A Batalha dos Deuses"
+        genero="Animação - Ação - Aventura"
+        duracao={45}
+        horario="18:00 - 20:00"
+        disponibilidade={true}
+      />
+      {/*card 4*/}
+      <Cards
+        imagem={require("@/assets/images/cavFilme.jpg")}
+        nome="Os Cavaleiros do Zodíaco – A Batalha dos Deuses"
+        genero="Animação - Ação - Aventura"
+        duracao={45}
+        horario="18:00 - 20:00"
+        disponibilidade={true}
       />
 
       <Footer />
@@ -30,7 +58,7 @@ export default function HomeScreen() {
 const estilo = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#646a17",
+    backgroundColor: "#040D07",
     padding: 20,
   },
   conteudo: {
@@ -39,7 +67,8 @@ const estilo = StyleSheet.create({
   servico: {
     fontSize: 22,
     fontWeight: "bold",
-    color: "white",
+    color: "#E6FFE9",
     marginTop: 28,
+    textAlign: "center",
   },
 });

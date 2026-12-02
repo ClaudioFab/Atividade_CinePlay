@@ -19,5 +19,6 @@ const estilo = StyleSheet.create({
     alignSelf: "center",
     resizeMode: "contain",
     marginTop: 10,
+    marginLeft: 0,
   }
 });

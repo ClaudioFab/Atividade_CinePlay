@@ -5,32 +5,32 @@ import Images from "@/components/cinema/images";
 export default function Header() {
   return (
     <View style={estilo.container}>
-      <Images endereco={require('@/assets/images/pipoca.png')} />
+      <Images endereco={require('@/assets/images/cineLogo.png')} />
       <Text style={estilo.titulo}>CinePlay</Text>
 
-      <Text style={estilo.subtitulo}>Emoção em cartaz!</Text>
+      <Text style={estilo.subtitulo}>Conecte-se à próxima sessão!</Text>
     </View>
   );
 }
 
 const estilo = StyleSheet.create({
   container: {
-    backgroundColor: "#df3131",
-    padding: 24,
+    backgroundColor: "#000000",
+    paddingBottom: 20,
     borderRadius: 16,
     alignItems: "center",
     borderWidth: 1,
-    borderColor: '#000000',
+    borderColor: '#00FF41',
   },
   titulo: {
     fontSize: 28,
     fontWeight: "bold",
-    color: "white",
+    color: "#E6FFE9",
     
   },
   subtitulo: {
     fontSize: 14,
-    color: "#ffffff",
+    color: "#80FF9E",
     marginTop: 8,
     textAlign: "center",
   },
