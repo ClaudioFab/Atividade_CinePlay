@@ -16,9 +16,13 @@ export default function Service({imagem,nome,genero,duracao,horario,disponibilid
 
       {/*Segunda view para alinhar texto*/}
       <View style={estilo.info}>
+
         <Text style={estilo.nome}>{nome}</Text>
+
         <Text style={estilo.genero}>Gênero: {genero}</Text>
-        <Text style={estilo.duracao}>{duracao} min</Text>
+
+        <Text style={estilo.duracao}>Duração: {duracao} min</Text>
+
         <Text style={estilo.horario}>Horário: {horario}</Text>
 
         <Text
