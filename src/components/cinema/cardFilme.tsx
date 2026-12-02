@@ -1,4 +1,4 @@
-import { Image, ImageSourcePropType, StyleSheet, Text, View } from "react-native";
+import { Image, ImageSourcePropType, StyleSheet, Text, View, Pressable, Linking } from "react-native";
 
 type ServiceProps = {
   imagem: ImageSourcePropType;
@@ -8,12 +8,23 @@ type ServiceProps = {
   horario: string;
   disponibilidade: boolean;
   avaliacao: number;
+  trailer: string;
 };
 
-export default function CardFilme({ imagem, nome, genero, duracao, horario, disponibilidade, avaliacao }: ServiceProps) {
+export default function CardFilme({ imagem, nome, genero, duracao, horario, disponibilidade, avaliacao, trailer }: ServiceProps) {
   return (
     <View style={estilo.card}>
-      <Image source={imagem} style={estilo.imagem} />
+      <View style={estilo.colunaImagem}>
+        <Image source={imagem} style={estilo.imagem} />
+
+        <Pressable
+          style={estilo.botaoTrailer}
+          onPress={() => Linking.openURL(trailer)}
+        >
+          <Text style={estilo.textoBotao}>Ver o trailer</Text>
+        </Pressable>
+      </View>
+
 
       {/*Segunda view para alinhar texto*/}
       <View style={estilo.info}>
@@ -31,7 +42,6 @@ export default function CardFilme({ imagem, nome, genero, duracao, horario, disp
         <Text style={estilo.avaliacao}>Avaliação: {" "}
           {"★".repeat(avaliacao)}
           {"☆".repeat(5 - avaliacao)}
-          {" "}= {avaliacao}
         </Text>
 
         <Text
@@ -42,6 +52,7 @@ export default function CardFilme({ imagem, nome, genero, duracao, horario, disp
         >
           {disponibilidade ? "Ingressos disponíveis" : "Sessão esgotada"}
         </Text>
+
       </View>
     </View>
   );
@@ -110,5 +121,25 @@ const estilo = StyleSheet.create({
     fontSize: 13,
     color: "#A3B8A8",
     lineHeight: 20,
+  },
+  botaoTrailer: {
+    backgroundColor: "#0B140E",
+    paddingVertical: 5,
+    paddingHorizontal: 10,
+    borderRadius: 8,
+    alignSelf: "flex-start",
+    marginTop: 8,
+    borderWidth: 1,
+    borderColor: "#00FF41",
+  },
+
+  textoBotao: {
+    color: "#00FF41",
+    fontSize: 12,
+    fontWeight: "bold",
+  },
+  colunaImagem: {
+    alignItems: "center",
+    marginRight: 12,
   },
 });

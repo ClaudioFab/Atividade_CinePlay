@@ -16,6 +16,7 @@ const filme1 = {
   horario: "18:00 - 18:50",
   disponibilidade: true,
   avaliacao: 3,
+  trailer: "https://www.youtube.com/watch?v=rPboqSA1a5I",
 };
 const filme2 = {
   imagem: require("@/assets/images/matrixFilme.png"),
@@ -25,6 +26,7 @@ const filme2 = {
   horario: "19:00 - 21:16",
   disponibilidade: false,
   avaliacao: 4,
+  trailer: "https://www.youtube.com/watch?v=2KnZac176Hs",
 };
 
 const filme3 = {
@@ -35,6 +37,7 @@ const filme3 = {
   horario: "20:00 - 22:44",
   disponibilidade: true,
   avaliacao: 4,
+  trailer: "https://www.youtube.com/watch?v=okJdrvOdZFI",
 };
 
 const filme4 = {
@@ -45,6 +48,7 @@ const filme4 = {
   horario: "18:00 - 20:18",
   disponibilidade: false,
   avaliacao: 4,
+  trailer: "https://www.youtube.com/watch?v=c9Bv1wcmcNA",
 };
 //-------------------------------------------------------------------
 
@@ -73,7 +77,7 @@ export default function HomeScreen() {
         horario={filme1.horario}
         avaliacao={filme1.avaliacao}
         disponibilidade={filme1.disponibilidade}
-        
+        trailer={filme1.trailer}
       />
 
       {/*card 2*/}
@@ -85,6 +89,7 @@ export default function HomeScreen() {
         horario={filme2.horario}
         avaliacao={filme2.avaliacao}
         disponibilidade={filme2.disponibilidade}
+        trailer={filme2.trailer}
       />
 
       {/*card 3*/}
@@ -96,6 +101,7 @@ export default function HomeScreen() {
         horario={filme3.horario}
         avaliacao={filme3.avaliacao}
         disponibilidade={filme3.disponibilidade}
+        trailer={filme3.trailer}
       />
 
       {/*card 4*/}
@@ -107,6 +113,7 @@ export default function HomeScreen() {
         horario={filme4.horario}
         avaliacao={filme4.avaliacao}
         disponibilidade={filme4.disponibilidade}
+        trailer={filme4.trailer}
       />
 
 
