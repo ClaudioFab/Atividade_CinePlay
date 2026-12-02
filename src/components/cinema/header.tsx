@@ -8,7 +8,7 @@ export default function Header() {
       <Images endereco={require('@/assets/images/cineLogo.png')} />
       <Text style={estilo.titulo}>CinePlay</Text>
 
-      <Text style={estilo.subtitulo}>Conecte-se à próxima sessão!</Text>
+      <Text style={estilo.subtitulo}>Sua melhor experiência em cinema!</Text>
     </View>
   );
 }

@@ -15,6 +15,7 @@ const filme1 = {
   duracao: 45,
   horario: "18:00 - 18:50",
   disponibilidade: true,
+  avaliacao: 3,
 };
 const filme2 = {
   imagem: require("@/assets/images/matrixFilme.png"),
@@ -23,6 +24,7 @@ const filme2 = {
   duracao: 136,
   horario: "19:00 - 21:16",
   disponibilidade: false,
+  avaliacao: 4,
 };
 
 const filme3 = {
@@ -32,6 +34,7 @@ const filme3 = {
   duracao: 164,
   horario: "20:00 - 22:44",
   disponibilidade: true,
+  avaliacao: 4,
 };
 
 const filme4 = {
@@ -41,6 +44,7 @@ const filme4 = {
   duracao: 138,
   horario: "18:00 - 20:18",
   disponibilidade: false,
+  avaliacao: 4,
 };
 //-------------------------------------------------------------------
 
@@ -67,7 +71,9 @@ export default function HomeScreen() {
         genero={filme1.genero}
         duracao={filme1.duracao}
         horario={filme1.horario}
+        avaliacao={filme1.avaliacao}
         disponibilidade={filme1.disponibilidade}
+        
       />
 
       {/*card 2*/}
@@ -77,6 +83,7 @@ export default function HomeScreen() {
         genero={filme2.genero}
         duracao={filme2.duracao}
         horario={filme2.horario}
+        avaliacao={filme2.avaliacao}
         disponibilidade={filme2.disponibilidade}
       />
 
@@ -87,6 +94,7 @@ export default function HomeScreen() {
         genero={filme3.genero}
         duracao={filme3.duracao}
         horario={filme3.horario}
+        avaliacao={filme3.avaliacao}
         disponibilidade={filme3.disponibilidade}
       />
 
@@ -97,6 +105,7 @@ export default function HomeScreen() {
         genero={filme4.genero}
         duracao={filme4.duracao}
         horario={filme4.horario}
+        avaliacao={filme4.avaliacao}
         disponibilidade={filme4.disponibilidade}
       />
 

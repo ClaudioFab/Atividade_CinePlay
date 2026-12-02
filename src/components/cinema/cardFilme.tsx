@@ -7,9 +7,10 @@ type ServiceProps = {
   duracao: number;
   horario: string;
   disponibilidade: boolean;
+  avaliacao: number;
 };
 
-export default function CardFilme({imagem,nome,genero,duracao,horario,disponibilidade,}: ServiceProps) {
+export default function CardFilme({ imagem, nome, genero, duracao, horario, disponibilidade, avaliacao }: ServiceProps) {
   return (
     <View style={estilo.card}>
       <Image source={imagem} style={estilo.imagem} />
@@ -24,6 +25,14 @@ export default function CardFilme({imagem,nome,genero,duracao,horario,disponibil
         <Text style={estilo.duracao}>Duração: {duracao} min</Text>
 
         <Text style={estilo.horario}>Horário: {horario}</Text>
+
+
+        {/* Avaliação de estrelas */}
+        <Text style={estilo.avaliacao}>Avaliação: {" "}
+          {"★".repeat(avaliacao)}
+          {"☆".repeat(5 - avaliacao)}
+          {" "}= {avaliacao}
+        </Text>
 
         <Text
           style={[
@@ -94,6 +103,12 @@ const estilo = StyleSheet.create({
     fontSize: 13,
     fontWeight: "bold",
     marginTop: 4,
+    lineHeight: 20,
+  },
+
+  avaliacao: {
+    fontSize: 13,
+    color: "#A3B8A8",
     lineHeight: 20,
   },
 });
