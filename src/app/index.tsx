@@ -1,5 +1,5 @@
 //Importação de recursos
-import { StyleSheet, Text, ScrollView } from "react-native";
+import { StyleSheet, Text, View, ScrollView } from "react-native";
 
 import Header from "@/components/cinema/header";
 import Cards from "@/components/cinema/cardFilme";
@@ -10,6 +10,14 @@ export default function HomeScreen() {
   return (
     <ScrollView style={estilo.container}>
       <Header />
+
+      <Text style={estilo.boasVindas}>
+        Bem-vindo ao CinePlay!
+      </Text>
+
+      {/* Linha divisora */}
+      <View style={estilo.linha} />
+
       <Text style={estilo.servico}>Filmes em cartaz</Text>
       {/* nome, genero, duracao, horario, disponibilidade, */}
 
@@ -31,7 +39,7 @@ export default function HomeScreen() {
         horario="18:00 - 20:00"
         disponibilidade={false}
       />
-    
+
 
       <Footer />
     </ScrollView>
@@ -53,5 +61,18 @@ const estilo = StyleSheet.create({
     color: "#E6FFE9",
     marginTop: 28,
     textAlign: "center",
+  },
+  boasVindas: {
+    fontSize: 16,
+    color: "#80FF9E",
+    textAlign: "center",
+    marginTop: 20,
+  },
+
+  //Linha divisora
+  linha: {
+    height: 1,
+    backgroundColor: "#00FF41",
+    marginTop: 15,
   },
 });
