@@ -5,7 +5,9 @@ import Images from "@/components/cinema/images";
 export default function Header() {
   return (
     <View style={estilo.container}>
-      <Images endereco={require('@/assets/images/cineLogo.png')} />
+
+      {/* exemplo */}
+      <Images endereco={require("@/assets/images/cineLogo.png")} />
       <Text style={estilo.titulo}>CinePlay</Text>
 
       <Text style={estilo.subtitulo}>Sua melhor experiência em cinema!</Text>
@@ -20,13 +22,12 @@ const estilo = StyleSheet.create({
     borderRadius: 16,
     alignItems: "center",
     borderWidth: 1,
-    borderColor: '#00FF41',
+    borderColor: "#00FF41",
   },
   titulo: {
     fontSize: 28,
     fontWeight: "bold",
     color: "#E6FFE9",
-    
   },
   subtitulo: {
     fontSize: 14,

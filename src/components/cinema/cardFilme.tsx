@@ -19,6 +19,9 @@ type ServiceProps = {
   trailer: string;
 };
 
+//Encurtado
+// export default function CardFilme(props:CardFilme){
+
 export default function CardFilme({
   imagem,
   nome,
